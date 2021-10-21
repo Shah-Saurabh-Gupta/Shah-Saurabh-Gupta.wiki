@@ -1,1 +1,0 @@
-_**It is the wiki of a desktop application of inventory management system.**_
