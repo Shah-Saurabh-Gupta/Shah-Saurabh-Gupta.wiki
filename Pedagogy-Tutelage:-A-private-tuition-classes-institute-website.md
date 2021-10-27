@@ -1,3 +1,5 @@
+_**Tech Stack**_ : `Reactjs`, `Tailwind CSS`, `MongoDB`, `Cloudinary`, `Express`, `NodeJs`, `Emailjs`
+
 ## Screenshot of Backend
 
 ![Tutorial Institute website backend](https://user-images.githubusercontent.com/68224553/107341595-30941c00-6ae5-11eb-80f6-71d9a4e908e3.PNG)
