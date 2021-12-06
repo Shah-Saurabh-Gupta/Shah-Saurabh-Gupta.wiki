@@ -6,6 +6,8 @@ _**Project Name**_
 
 _**Version Naming Convention**_ 
 
+## Goals of the project
+
 ## Walk through the project
 
 ## Screenshots
